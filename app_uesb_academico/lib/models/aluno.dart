@@ -96,8 +96,8 @@ class Aluno extends Pessoa with Ano {
       'id': 1234,
       'nome': 'Maria',
       'ano letivo': DateTime.now().year,
-      'nota1': 8,
-      'nota2': 6,
+      'aluno.nota1': 8,
+      'aluno.nota2': 6,
       'media': media,
     };
   }
