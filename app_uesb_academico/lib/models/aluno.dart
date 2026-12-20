@@ -93,11 +93,11 @@ class Aluno extends Pessoa with Ano {
   // Converte o objeto em Map, estrutura chave/valor que o Firestore aceita.
   Map<String, dynamic> toMap() {
     return {
-      'id': id,
-      'nome': nome,
-      'ano': ano,
-      'nota1': nota1,
-      'nota2': nota2,
+      'id': 1234,
+      'nome': 'Maria',
+      'ano letivo': DateTime.now().year,
+      'nota1': 8,
+      'nota2': 6,
       'media': media,
     };
   }
